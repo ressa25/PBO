@@ -1,4 +1,4 @@
-Pertemuan 1 Pengenalan Pemrograman Berorientasi Objek (OOP)
+# Pertemuan 1 Pengenalan Pemrograman Berorientasi Objek (OOP)
 
 Pemrograman Berorientasi Objek (OOP) adalah gaya pemrograman yang berfokus pada objek. Semua data dan fungsi dibungkus ke dalam class atau object, sehingga program disusun dari kumpulan objek yang saling berinteraksi, mirip cara manusia memandang dunia nyata.
 
@@ -11,7 +11,7 @@ Class menguraikan data (atribut) dan perilaku (method) yang dimiliki objeknya.
 Membuat class berarti memodelkan data dan kemampuan sebuah objek ke dalam bentuk kode.
 Dari satu class bisa dibuat banyak objek, seperti membangun banyak rumah dari satu set cetak biru.
 
-Kesimpulan
+# Kesimpulan
 
 Pemrograman Berorientasi Objek (OOP) menyusun program dari kumpulan objek yang menyatukan data (atribut) dan perilaku (method) dalam satu class. Class berfungsi sebagai cetak biru, sedangkan objek adalah wujud nyatanya, dan dari satu class bisa dibuat banyak objek.
 
