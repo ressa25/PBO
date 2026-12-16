@@ -1,15 +1,15 @@
-Pertemuan 5 – Encapsulation (Konsep) dalam Java
+# Pertemuan 5 Encapsulation (Konsep) dalam Java
 
-Penjelasan dasar tentang konsep enkapsulasi (encapsulation) pada pemrograman berorientasi objek menggunakan Java.
+Enkapsulasi adalah proses pembungkusan data dan method ke dalam satu kesatuan bernama class, atau sering disebut information hiding. Intinya, class yang kita buat diberi perlindungan dan batasan akses sehingga detail internalnya tidak bisa diubah sembarangan dari luar.
 
-Tujuan Pembelajaran
-Memahami konsep encapsulation dengan class.
-Mengetahui tingkat akses, getter dan setter, serta manfaat enkapsulasi.
+Untuk menerapkannya, atribut dideklarasikan sebagai private, lalu disediakan method public get dan set untuk membaca dan mengubah nilainya. Setter dipakai untuk mengubah nilai atribut, sedangkan getter dipakai untuk mengambil nilainya.
 
-Konsep Dasar
+Ada tiga tingkat akses. Private hanya bisa diakses oleh class yang memilikinya, protected bisa diakses oleh class itu dan class turunannya, dan public bisa diakses oleh seluruh bagian program.
 
-Enkapsulasi adalah proses pembungkusan data dan method ke dalam satu kesatuan bernama class, atau sering disebut information hiding (penyembunyian informasi). Intinya, class yang kita buat diberi perlindungan dan batasan akses.
+Manfaat enkapsulasi antara lain kontrol yang lebih baik terhadap atribut dan method, atribut bisa dibuat read-only atau write-only, kode lebih fleksibel untuk diubah, dan data lebih aman. Constructor, yaitu method khusus dengan nama sama seperti class dan tanpa tipe kembalian, dipakai untuk menginisialisasi objek.
 
-Kesimpulan
+## Kesimpulan
 
-Enkapsulasi membungkus data dan method dalam satu class sekaligus menyembunyikan detail internalnya. Caranya dengan menjadikan atribut private dan menyediakan method get dan set yang public. Hasilnya, data lebih aman dan terkontrol, kode lebih fleksibel untuk diubah, dan objek dapat dipakai tanpa perlu tahu cara kerja di dalamnya.
+Enkapsulasi membungkus data dan method dalam satu class sekaligus menyembunyikan detail internalnya. Caranya dengan menjadikan atribut private dan menyediakan method get dan set yang public.
+
+Hasilnya, data lebih aman dan terkontrol, kode lebih fleksibel untuk diubah, dan objek dapat dipakai tanpa perlu tahu cara kerja di dalamnya.
